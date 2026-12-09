@@ -1,23 +1,23 @@
 {
  "version": 1,
  "source": "농산물유통정보(KAMIS) 전국 평균 소매가",
- "surveyDate": "2026-12-08",
+ "surveyDate": "2026-12-09",
  "items": [
   {
    "key": "귤",
    "unit": "10개",
-   "price": 3556,
-   "date": "2026-12-08",
-   "perKg": 3556,
-   "weekAgo": 3642
+   "price": 3510,
+   "date": "2026-12-09",
+   "perKg": 3510,
+   "weekAgo": 3643
   },
   {
    "key": "시금치",
    "unit": "100g",
-   "price": 1126,
-   "date": "2026-12-08",
-   "perKg": 18000,
-   "weekAgo": 1082,
+   "price": 1104,
+   "date": "2026-12-09",
+   "perKg": 17650,
+   "weekAgo": 1122,
    "mart": {
     "date": "2026-10-23",
     "ratio": 1.6
@@ -26,34 +26,34 @@
   {
    "key": "굴",
    "unit": "1kg",
-   "price": 24117,
-   "date": "2026-12-08",
-   "perKg": 24117,
-   "weekAgo": 25638
+   "price": 23811,
+   "date": "2026-12-09",
+   "perKg": 23811,
+   "weekAgo": 25760
   },
   {
    "key": "딸기",
    "unit": "500g",
-   "price": 11738,
-   "date": "2026-12-08",
-   "perKg": 23476,
-   "weekAgo": 14909
+   "price": 11031,
+   "date": "2026-12-09",
+   "perKg": 22062,
+   "weekAgo": 14448
   },
   {
    "key": "미나리",
    "unit": "100g",
-   "price": 2000,
-   "date": "2026-12-08",
-   "perKg": 20000,
-   "weekAgo": 1892
+   "price": 2015,
+   "date": "2026-12-09",
+   "perKg": 20150,
+   "weekAgo": 1878
   },
   {
    "key": "양파",
    "unit": "1kg",
-   "price": 2413,
-   "date": "2026-12-08",
-   "perKg": 2600,
-   "weekAgo": 2100,
+   "price": 2469,
+   "date": "2026-12-09",
+   "perKg": 2660,
+   "weekAgo": 2217,
    "mart": {
     "date": "2026-10-23",
     "ratio": 1.08
@@ -63,9 +63,9 @@
    "key": "감자",
    "unit": "100g",
    "price": 382,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "perKg": 4380,
-   "weekAgo": 352,
+   "weekAgo": 351,
    "mart": {
     "date": "2026-10-23",
     "ratio": 1.15
@@ -74,10 +74,10 @@
   {
    "key": "오이",
    "unit": "10개",
-   "price": 13287,
-   "date": "2026-12-08",
-   "perKg": 10930,
-   "weekAgo": 10634,
+   "price": 13584,
+   "date": "2026-12-09",
+   "perKg": 11180,
+   "weekAgo": 10830,
    "mart": {
     "date": "2026-10-23",
     "ratio": 1.65
@@ -86,50 +86,50 @@
   {
    "key": "수박",
    "unit": "1개",
-   "price": 21547,
-   "date": "2026-12-08",
-   "perKg": 3078,
-   "weekAgo": 21200
+   "price": 21140,
+   "date": "2026-12-09",
+   "perKg": 3020,
+   "weekAgo": 21305
   },
   {
    "key": "포도",
    "unit": "2kg",
-   "price": 12621,
-   "date": "2026-12-08",
-   "perKg": 6310,
-   "weekAgo": 10969
+   "price": 12662,
+   "date": "2026-12-09",
+   "perKg": 6331,
+   "weekAgo": 10995
   },
   {
    "key": "배",
    "unit": "10개",
-   "price": 28271,
-   "date": "2026-12-08",
-   "perKg": 4712,
-   "weekAgo": 28082
+   "price": 27770,
+   "date": "2026-12-09",
+   "perKg": 4628,
+   "weekAgo": 28050
   },
   {
    "key": "꽃게",
    "unit": "1kg",
    "price": 16537,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "perKg": 16537,
-   "weekAgo": 16726
+   "weekAgo": 16437
   },
   {
    "key": "사과",
    "unit": "10개",
-   "price": 19378,
-   "date": "2026-12-08",
-   "perKg": 6459,
-   "weekAgo": 18202
+   "price": 19529,
+   "date": "2026-12-09",
+   "perKg": 6510,
+   "weekAgo": 18152
   },
   {
    "key": "고구마",
    "unit": "1kg",
-   "price": 5031,
-   "date": "2026-12-08",
-   "perKg": 7180,
-   "weekAgo": 5008,
+   "price": 5051,
+   "date": "2026-12-09",
+   "perKg": 7210,
+   "weekAgo": 4987,
    "mart": {
     "date": "2026-10-23",
     "ratio": 1.43
@@ -138,18 +138,18 @@
   {
    "key": "배추",
    "unit": "1포기",
-   "price": 2878,
-   "date": "2026-12-08",
-   "perKg": 1439,
-   "weekAgo": 2632
+   "price": 2883,
+   "date": "2026-12-09",
+   "perKg": 1442,
+   "weekAgo": 2691
   },
   {
    "key": "대파",
    "unit": "1kg",
-   "price": 2830,
-   "date": "2026-12-08",
-   "perKg": 4340,
-   "weekAgo": 2726,
+   "price": 2858,
+   "date": "2026-12-09",
+   "perKg": 4380,
+   "weekAgo": 2761,
    "mart": {
     "date": "2026-10-23",
     "ratio": 1.53
@@ -158,18 +158,18 @@
   {
    "key": "무",
    "unit": "1개",
-   "price": 1996,
-   "date": "2026-12-08",
-   "perKg": 1331,
-   "weekAgo": 1894
+   "price": 2010,
+   "date": "2026-12-09",
+   "perKg": 1340,
+   "weekAgo": 1873
   },
   {
    "key": "당근",
    "unit": "1kg",
-   "price": 4348,
-   "date": "2026-12-08",
-   "perKg": 5100,
-   "weekAgo": 4611,
+   "price": 4383,
+   "date": "2026-12-09",
+   "perKg": 5140,
+   "weekAgo": 4610,
    "mart": {
     "date": "2026-10-23",
     "ratio": 1.17
@@ -178,10 +178,10 @@
   {
    "key": "양배추",
    "unit": "1포기",
-   "price": 3803,
-   "date": "2026-12-08",
+   "price": 3794,
+   "date": "2026-12-09",
    "perKg": 1580,
-   "weekAgo": 3966,
+   "weekAgo": 3973,
    "mart": {
     "date": "2026-10-23",
     "ratio": 0.83
@@ -190,18 +190,18 @@
   {
    "key": "바나나",
    "unit": "100g",
-   "price": 330,
-   "date": "2026-12-08",
-   "perKg": 3300,
-   "weekAgo": 318
+   "price": 331,
+   "date": "2026-12-09",
+   "perKg": 3310,
+   "weekAgo": 321
   },
   {
    "key": "애호박",
    "unit": "1개",
-   "price": 1770,
-   "date": "2026-12-08",
-   "perKg": 5110,
-   "weekAgo": 1698,
+   "price": 1858,
+   "date": "2026-12-09",
+   "perKg": 5360,
+   "weekAgo": 1711,
    "mart": {
     "date": "2026-10-23",
     "ratio": 0.87
@@ -210,26 +210,26 @@
   {
    "key": "콩나물",
    "unit": "300g",
-   "price": 1960,
-   "date": "2026-12-01",
-   "perKg": 6533,
-   "weekAgo": 1951
+   "price": 1928,
+   "date": "2026-12-08",
+   "perKg": 6427,
+   "weekAgo": 1960
   },
   {
    "key": "부추",
    "unit": "100g",
-   "price": 1073,
-   "date": "2026-12-08",
-   "perKg": 10730,
-   "weekAgo": 934
+   "price": 1109,
+   "date": "2026-12-09",
+   "perKg": 11090,
+   "weekAgo": 950
   },
   {
    "key": "깻잎",
    "unit": "50g",
-   "price": 1414,
-   "date": "2026-12-08",
-   "perKg": 35840,
-   "weekAgo": 1400,
+   "price": 1409,
+   "date": "2026-12-09",
+   "perKg": 35710,
+   "weekAgo": 1384,
    "mart": {
     "date": "2026-10-23",
     "ratio": 1.27
@@ -238,10 +238,10 @@
   {
    "key": "상추",
    "unit": "100g",
-   "price": 1167,
-   "date": "2026-12-08",
-   "perKg": 20430,
-   "weekAgo": 1162,
+   "price": 1161,
+   "date": "2026-12-09",
+   "perKg": 20320,
+   "weekAgo": 1161,
    "mart": {
     "date": "2026-10-23",
     "ratio": 1.75
@@ -250,10 +250,10 @@
   {
    "key": "풋고추",
    "unit": "100g",
-   "price": 1571,
-   "date": "2026-12-08",
-   "perKg": 17510,
-   "weekAgo": 1657,
+   "price": 1568,
+   "date": "2026-12-09",
+   "perKg": 17480,
+   "weekAgo": 1655,
    "mart": {
     "date": "2026-10-23",
     "ratio": 1.11
@@ -262,10 +262,10 @@
   {
    "key": "깐마늘",
    "unit": "1kg",
-   "price": 11431,
-   "date": "2026-12-08",
+   "price": 11435,
+   "date": "2026-12-09",
    "perKg": 13080,
-   "weekAgo": 11910,
+   "weekAgo": 11864,
    "mart": {
     "date": "2026-10-23",
     "ratio": 1.14
@@ -274,58 +274,58 @@
   {
    "key": "느타리버섯",
    "unit": "100g",
-   "price": 994,
-   "date": "2026-12-08",
-   "perKg": 9940,
-   "weekAgo": 968
+   "price": 998,
+   "date": "2026-12-09",
+   "perKg": 9980,
+   "weekAgo": 987
   },
   {
    "key": "새송이버섯",
    "unit": "100g",
-   "price": 539,
-   "date": "2026-12-08",
-   "perKg": 5390,
-   "weekAgo": 571
+   "price": 537,
+   "date": "2026-12-09",
+   "perKg": 5370,
+   "weekAgo": 578
   },
   {
    "key": "팽이버섯",
    "unit": "150g",
-   "price": 531,
-   "date": "2026-12-08",
-   "perKg": 3540,
-   "weekAgo": 530
+   "price": 540,
+   "date": "2026-12-09",
+   "perKg": 3600,
+   "weekAgo": 532
   },
   {
    "key": "브로콜리",
    "unit": "1개",
-   "price": 1974,
-   "date": "2026-12-08",
-   "perKg": 6580,
-   "weekAgo": 2171
+   "price": 1904,
+   "date": "2026-12-09",
+   "perKg": 6347,
+   "weekAgo": 2138
   },
   {
    "key": "파프리카",
    "unit": "1개",
-   "price": 1246,
-   "date": "2026-12-08",
-   "perKg": 6230,
-   "weekAgo": 1281
+   "price": 1262,
+   "date": "2026-12-09",
+   "perKg": 6310,
+   "weekAgo": 1279
   },
   {
    "key": "돼지고기 앞다리",
    "unit": "100g",
-   "price": 1607,
-   "date": "2026-12-08",
-   "perKg": 16070,
-   "weekAgo": 1591
+   "price": 1603,
+   "date": "2026-12-09",
+   "perKg": 16030,
+   "weekAgo": 1590
   },
   {
    "key": "삼겹살",
    "unit": "100g",
-   "price": 2808,
-   "date": "2026-12-08",
-   "perKg": 32540,
-   "weekAgo": 2785,
+   "price": 2800,
+   "date": "2026-12-09",
+   "perKg": 32440,
+   "weekAgo": 2783,
    "mart": {
     "date": "2026-10-23",
     "ratio": 1.16
@@ -334,10 +334,10 @@
   {
    "key": "돼지고기 목살",
    "unit": "100g",
-   "price": 2647,
-   "date": "2026-12-08",
-   "perKg": 32570,
-   "weekAgo": 2592,
+   "price": 2624,
+   "date": "2026-12-09",
+   "perKg": 32290,
+   "weekAgo": 2601,
    "mart": {
     "date": "2026-10-23",
     "ratio": 1.23
@@ -346,10 +346,10 @@
   {
    "key": "소고기 불고기",
    "unit": "100g",
-   "price": 5034,
-   "date": "2026-12-08",
-   "perKg": 68960,
-   "weekAgo": 5310,
+   "price": 5031,
+   "date": "2026-12-09",
+   "perKg": 68920,
+   "weekAgo": 5312,
    "mart": {
     "date": "2026-10-23",
     "ratio": 1.37
@@ -358,49 +358,49 @@
   {
    "key": "소고기 국거리",
    "unit": "100g",
-   "price": 7032,
-   "date": "2026-12-08",
-   "perKg": 70320,
-   "weekAgo": 7065
+   "price": 7056,
+   "date": "2026-12-09",
+   "perKg": 70560,
+   "weekAgo": 7052
   },
   {
    "key": "닭고기",
    "unit": "1kg",
-   "price": 5087,
-   "date": "2026-12-08",
-   "perKg": 5087,
+   "price": 5084,
+   "date": "2026-12-09",
+   "perKg": 5084,
    "weekAgo": 5162
   },
   {
    "key": "계란",
    "unit": "30구",
    "price": 6898,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "perKg": 3832,
    "weekAgo": 6820
   },
   {
    "key": "고등어",
    "unit": "1손",
-   "price": 5252,
-   "date": "2026-12-08",
-   "weekAgo": 5146
+   "price": 5255,
+   "date": "2026-12-09",
+   "weekAgo": 5166
   },
   {
    "key": "갈치",
    "unit": "1마리",
-   "price": 7729,
-   "date": "2026-12-08",
-   "perKg": 19322,
-   "weekAgo": 8713
+   "price": 7686,
+   "date": "2026-12-09",
+   "perKg": 19215,
+   "weekAgo": 8602
   },
   {
    "key": "오징어",
    "unit": "1마리",
    "price": 3305,
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "perKg": 21760,
-   "weekAgo": 3805,
+   "weekAgo": 3874,
    "mart": {
     "date": "2026-10-23",
     "ratio": 1.97
@@ -409,18 +409,18 @@
   {
    "key": "동태",
    "unit": "1마리",
-   "price": 3837,
-   "date": "2026-12-08",
-   "perKg": 7674,
-   "weekAgo": 4476
+   "price": 3904,
+   "date": "2026-12-09",
+   "perKg": 7808,
+   "weekAgo": 4453
   },
   {
    "key": "새우",
    "unit": "10마리",
-   "price": 5256,
-   "date": "2026-12-08",
-   "perKg": 28670,
-   "weekAgo": 5304,
+   "price": 5293,
+   "date": "2026-12-09",
+   "perKg": 28870,
+   "weekAgo": 5212,
    "mart": {
     "date": "2026-10-23",
     "ratio": 1.36
@@ -429,17 +429,17 @@
   {
    "key": "홍합",
    "unit": "1kg",
-   "price": 3675,
-   "date": "2026-12-08",
-   "perKg": 3675,
-   "weekAgo": 3726
+   "price": 3671,
+   "date": "2026-12-09",
+   "perKg": 3671,
+   "weekAgo": 3723
   },
   {
    "key": "바지락",
    "unit": "1kg",
-   "price": 10912,
-   "date": "2026-12-08",
-   "perKg": 10912,
+   "price": 10920,
+   "date": "2026-12-09",
+   "perKg": 10920,
    "weekAgo": 10245
   },
   {
